@@ -22,4 +22,13 @@ We decide to meet again the next day to organize our work process.
 * Rules to commit
 * Allocation of the tasks
 
- Next Meeting : The 26th October 2018 at 1pm.
+Next Meeting : The 26th October 2018 at 1pm.
+
+# People Present in this Meeting
+Jonathan PIERRE
+
+Hugo PILON
+
+Christopher LANG
+
+Peter ARCHER
